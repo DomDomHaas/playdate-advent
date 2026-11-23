@@ -19,7 +19,7 @@ import card25 from "@/assets/2026/cards/card=25.png";
 export const getCards = () => {
   return [
     card1,
-    // card2,
+    undefined,
     card3,
     undefined,
     card5,
@@ -28,7 +28,7 @@ export const getCards = () => {
     undefined,
     card9,
     undefined,
-    //     card11,
+    undefined,
     card12,
     undefined,
     undefined,
@@ -36,7 +36,7 @@ export const getCards = () => {
     undefined,
     card17,
     undefined,
-    //    card19,
+    undefined,
     card20,
     card21,
     card22,
