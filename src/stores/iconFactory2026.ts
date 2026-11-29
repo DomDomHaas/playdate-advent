@@ -3,18 +3,20 @@ import icon2 from "@/assets/2026/icons/icon=2.png";
 import icon3 from "@/assets/2026/icons/icon=3.png";
 import icon5 from "@/assets/2026/icons/icon=5.png";
 import icon6 from "@/assets/2026/icons/icon=6.png";
+import icon8 from "@/assets/2026/icons/icon=8.png";
 import icon9 from "@/assets/2026/icons/icon=9.png";
 import icon11 from "@/assets/2026/icons/icon=11.png";
 import icon12 from "@/assets/2026/icons/icon=12.png";
+import icon13 from "@/assets/2026/icons/icon=13.png";
 import icon15 from "@/assets/2026/icons/icon=15.png";
 import icon17 from "@/assets/2026/icons/icon=17.png";
 import icon19 from "@/assets/2026/icons/icon=19.png";
-import icon20 from "@/assets/2026/icons/icon=20.png";
+// import icon20 from "@/assets/2026/icons/icon=20.png";
 import icon21 from "@/assets/2026/icons/icon=21.png";
 import icon22 from "@/assets/2026/icons/icon=22.png";
 import icon23 from "@/assets/2026/icons/icon=23.png";
 import icon24 from "@/assets/2026/icons/icon=24.png";
-import icon25 from "@/assets/2026/icons/icon=25.png";
+// import icon25 from "@/assets/2026/icons/icon=25.png";
 
 export const getIcons = () => {
   return [
@@ -25,23 +27,23 @@ export const getIcons = () => {
     icon5,
     icon6,
     undefined,
-    undefined,
+    icon8,
     icon9,
     undefined,
     icon11,
     icon12,
-    undefined,
+    icon13,
     undefined,
     icon15,
     undefined,
     icon17,
     undefined,
     icon19,
-    icon20,
+    undefined,
     icon21,
     icon22,
     icon23,
     icon24,
-    icon25,
+    undefined,
   ];
 };
