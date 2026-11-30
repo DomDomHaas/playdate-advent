@@ -1,5 +1,5 @@
 Day,Name,Discount,Dev,Requested artwork? Y/N,Screenshots (y/n),Icon (Y/N),Date Confirmed,Sale Confirmed,Url,Catalog,DevUrl,CoverImgUrl
-1,Dogs Play Pawker,,Ledbetter,Yes,yes,yes,TRUE,FALSE,https://ledbetter-games.itch.io/pawker,,https://ledbetter-games.itch.io/,
+1,Dogs Play Pawker,,Ledbetter,Yes,yes,yes,TRUE,TRUE,https://ledbetter-games.itch.io/pawker,,https://ledbetter-games.itch.io/,https://img.itch.zone/aW1hZ2UvNTM0MjIwMi8zMjEzMjIyNy5wbmc=/original/GamYux.png
 2,Gravi-Maze,,webdemon,Yes,yes,no,TRUE,FALSE,https://webdemon.itch.io/playdate-gravi-maze,,https://webdemon.itch.io/,https://img.itch.zone/aW1hZ2UvNDM4NjQ5Ni8yNjE4Mzk1My5naWY=/original/Sbi7Xy.gif
 3,Space Oddsock,,toni,Yes,yes,yes,TRUE,FALSE,https://toni.itch.io/space-oddsock,,https://toni.itch.io/,https://img.itch.zone/aW1nLzMxNTY4MDE5LnBuZw==/original/WZCAIF.png
 4,,,,,no,no,FALSE,FALSE,,,,
@@ -15,7 +15,7 @@ Day,Name,Discount,Dev,Requested artwork? Y/N,Screenshots (y/n),Icon (Y/N),Date C
 14,,,,,no,no,FALSE,FALSE,,,,
 15,2026 Playdate Yulelog,,Xanialasagna,,yes,yes,TRUE,FALSE,https://xanialasagna.itch.io/the-yulelog-fireplace,,https://xanialasagna.itch.io/,https://img.itch.zone/aW1nLzE0NTI3NTY4LnBuZw==/original/i2Cv9V.png
 16,,,,,no,no,FALSE,FALSE,,,,
-17,Breakneck Caves,,YoukaiCountry,,no,no,FALSE,FALSE,https://youkaicountry.itch.io/breakneck-caverns,,https://youkaicountry.itch.io/,https://img.itch.zone/aW1nLzMxMjcxOTQ2LnBuZw==/original/b1Yiof.png
+17,Breakneck Caves,,YoukaiCountry,,yes,yes,FALSE,FALSE,https://youkaicountry.itch.io/breakneck-caverns,,https://youkaicountry.itch.io/,https://img.itch.zone/aW1nLzMxMjcxOTQ2LnBuZw==/original/b1Yiof.png
 18,,,,,no,no,FALSE,FALSE,,,,
 19,Boondoggle,,Xanialasagna,No,yes,yes,TRUE,FALSE,https://xanialasagna.itch.io/boondoggle-beta,,https://xanialasagna.itch.io/,https://img.itch.zone/aW1nLzIyODM1ODk4LnBuZw==/original/V01YdI.png
 20,TBA,,Cassette,No,no,no,TRUE,FALSE,,,,

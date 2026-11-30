@@ -125,7 +125,7 @@ export const usePlaydateStore = defineStore(PD_STORE, () => {
   };
 
   setInterval(() => {
-    fetchConfig();
+    void fetchConfig();
   }, 60000); // check every minute
 
   return {
