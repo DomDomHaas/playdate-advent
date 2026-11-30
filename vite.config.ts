@@ -18,8 +18,14 @@ export default ({ mode }: { mode: string }) => {
   const buildSourceMaps = env.VITE_BUILD_SOURCEMAPS === "true";
 
   env.VITE_LOCAL_STORAGE_SUFFIX = buildTarget || "";
+  env.VITE_CONFIG_NAME = `${buildTarget}.json`;
+  console.log(`Suffix ${env.VITE_LOCAL_STORAGE_SUFFIX}`);
 
   const outDir = buildTarget === "prod" ? "dist" : "dist/beta";
+
+  const startDate = buildTarget === "prod" ? "2026-12-01" : "2026-11-01";
+  env.VITE_START_DATE = startDate;
+  console.log(`startDate ${env.VITE_START_DATE}`);
 
   return defineConfig({
     staged: {
