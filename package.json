@@ -4,9 +4,11 @@
   "private": true,
   "scripts": {
     "dev": "vp dev",
-    "build": "run-p type-check \"build-only {@}\" --",
+    "build": "run-s type-check build:prod build:beta",
     "preview": "vp preview",
     "build-only": "vp build",
+    "build:beta": "BUILD_TARGET=beta vp build",
+    "build:prod": "BUILD_TARGET=prod vp build",
     "type-check": "vue-tsc --noEmit -p tsconfig.app.json --composite false",
     "lint": "vp lint",
     "lint:fix": "vp lint --fix",

@@ -4,15 +4,22 @@ import { defineConfig, loadEnv, lazyPlugins } from "vite-plus";
 import Components from "unplugin-vue-components/vite";
 import { AntDesignVueResolver } from "unplugin-vue-components/resolvers";
 import vue from "@vitejs/plugin-vue";
-import vueDevTools from "vite-plugin-vue-devtools";
-import { unstableRolldownAdapter, analyzer } from "vite-bundle-analyzer";
+// import vueDevTools from "vite-plugin-vue-devtools";
+// import { unstableRolldownAdapter, analyzer } from "vite-bundle-analyzer";
 
 const version = process.env.npm_package_version;
 
 // https://vitejs.dev/config/
 export default ({ mode }: { mode: string }) => {
+  const buildTarget = process.env.BUILD_TARGET;
+  console.log(`Vite config with target ${buildTarget}`);
+
   const env = loadEnv(mode, process.cwd());
   const buildSourceMaps = env.VITE_BUILD_SOURCEMAPS === "true";
+
+  env.VITE_LOCAL_STORAGE_SUFFIX = buildTarget || "";
+
+  const outDir = buildTarget === "prod" ? "dist" : "dist/beta";
 
   return defineConfig({
     staged: {
@@ -67,7 +74,7 @@ export default ({ mode }: { mode: string }) => {
     build: {
       sourcemap: buildSourceMaps,
       // cssCodeSplit: true,
-      outDir: "dist",
+      outDir,
       // outDir: 'public/assets/',
       assetsInlineLimit: 0,
       minify: !buildSourceMaps,
