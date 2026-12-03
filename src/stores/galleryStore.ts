@@ -26,6 +26,9 @@ export const useGalleryStore = defineStore(GALLERY_STORE, () => {
     icons.value = (await getIcons(year)) || [];
     screenshotsCards.value = (await getCards(year)) || [];
 
+    console.log("screenshotsCards");
+    console.log(screenshotsCards.value);
+
     loading.value = false;
   };
 

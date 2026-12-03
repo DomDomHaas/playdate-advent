@@ -5,6 +5,7 @@ import icon5 from "@/assets/2026/icons/icon=5.png";
 import icon6 from "@/assets/2026/icons/icon=6.png";
 import icon8 from "@/assets/2026/icons/icon=8.png";
 import icon9 from "@/assets/2026/icons/icon=9.png";
+import icon10 from "@/assets/calendar/adventGift=5.png";
 import icon11 from "@/assets/2026/icons/icon=11.png";
 import icon12 from "@/assets/2026/icons/icon=12.png";
 import icon13 from "@/assets/2026/icons/icon=13.png";
@@ -29,7 +30,7 @@ export const getIcons = () => {
     undefined,
     icon8,
     icon9,
-    undefined,
+    icon10,
     icon11,
     icon12,
     icon13,
