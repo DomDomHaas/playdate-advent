@@ -9,6 +9,7 @@ import card10 from "@/assets/2026/cards/card=10.png";
 import card11 from "@/assets/2026/cards/card=11.png";
 import card12 from "@/assets/2026/cards/card=12.png";
 // import card13 from "@/assets/2026/cards/card=13.png";
+import card14 from "@/assets/2026/cards/card=14.png";
 import card15 from "@/assets/2026/cards/card=15.png";
 import card17 from "@/assets/2026/cards/card=17.png";
 import card19 from "@/assets/2026/cards/card=19.png";
@@ -34,7 +35,7 @@ export const getCards = () => {
     card11,
     card12,
     undefined,
-    undefined,
+    card14,
     card15,
     undefined,
     card17,
