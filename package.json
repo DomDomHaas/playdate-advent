@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "vp dev",
-    "build": "run-s type-check build:prod build:beta",
+    "build": "run-s type-check build:prod",
     "preview": "vp preview",
     "build-only": "vp build",
     "build:beta": "BUILD_TARGET=beta vp build",
