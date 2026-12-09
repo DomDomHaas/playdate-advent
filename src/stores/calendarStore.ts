@@ -274,7 +274,7 @@ export const useCalendarStore = defineStore(CALENDAR_STORE, () => {
   }
 
   const rotatedDays = new Map<string, number[]>(
-    Object.entries({ "2023": [22], "2024": [], "2025": [12] }),
+    Object.entries({ "2023": [22], "2024": [], "2025": [12], "2026": [] }),
   );
 
   const currentDayRotated = computed(() => {

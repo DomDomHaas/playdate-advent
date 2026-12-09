@@ -13,7 +13,7 @@ import icon14 from "@/assets/2026/icons/icon=14.png";
 import icon15 from "@/assets/2026/icons/icon=15.png";
 import icon17 from "@/assets/2026/icons/icon=17.png";
 import icon19 from "@/assets/2026/icons/icon=19.png";
-// import icon20 from "@/assets/2026/icons/icon=20.png";
+import icon20 from "@/assets/2026/icons/icon=20.png";
 import icon21 from "@/assets/2026/icons/icon=21.png";
 import icon22 from "@/assets/2026/icons/icon=22.png";
 import icon23 from "@/assets/2026/icons/icon=23.png";
@@ -41,7 +41,7 @@ export const getIcons = () => {
     icon17,
     undefined,
     icon19,
-    undefined,
+    icon20,
     icon21,
     icon22,
     icon23,
