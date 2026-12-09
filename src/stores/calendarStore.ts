@@ -294,7 +294,7 @@ export const useCalendarStore = defineStore(CALENDAR_STORE, () => {
 
     if (calYear === "2026") {
       const dayNumber = calendarIndex.value;
-      return [4, 7, 16, 18, 20].includes(dayNumber);
+      return [4, 7, 16, 18].includes(dayNumber);
     }
 
     return false;
