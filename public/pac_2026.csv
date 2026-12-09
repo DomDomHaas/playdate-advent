@@ -3,13 +3,13 @@ Day,Name,Discount,Dev,Requested artwork? Y/N,Screenshots (y/n),Icon (Y/N),Date C
 2,Gravi-Maze,50%,webdemon,Yes,yes,no,TRUE,TRUE,https://webdemon.itch.io/playdate-gravi-maze,,https://webdemon.itch.io/,https://img.itch.zone/aW1hZ2UvNDM4NjQ5Ni8yNjE4Mzk1My5naWY=/original/Sbi7Xy.gif
 3,Space Oddsock,25%,toni,Yes,yes,yes,TRUE,TRUE,https://toni.itch.io/space-oddsock,,https://toni.itch.io/,https://img.itch.zone/aW1nLzMxNTY4MDE5LnBuZw==/original/WZCAIF.png
 4,,,,,no,no,FALSE,FALSE,,,,
-5,Mouse gun,,Silvermedal games,No,yes,yes,TRUE,TRUE,https://silvermedal.itch.io/mousegun,,https://silvermedal.itch.io/,https://img.itch.zone/aW1hZ2UvMzg3MDU4OS8yMzMyNjE3My5naWY=/original/JE0TC%2B.gif
-6,Cranky miner,,Wiedo ,Yes,yes,yes,TRUE,TRUE,https://wiedo.itch.io/cranky-miner,,https://wiedo.itch.io/,https://img.itch.zone/aW1nLzMxNDgwMzE0LnBuZw==/original/kzm%2FoQ.png
+5,Mouse gun,50%,Silvermedal games,No,yes,yes,TRUE,TRUE,https://silvermedal.itch.io/mousegun,,https://silvermedal.itch.io/,https://img.itch.zone/aW1hZ2UvMzg3MDU4OS8yMzMyNjE3My5naWY=/original/JE0TC%2B.gif
+6,Cranky miner,30%,Wiedo ,Yes,yes,yes,TRUE,TRUE,https://wiedo.itch.io/cranky-miner,,https://wiedo.itch.io/,https://img.itch.zone/aW1nLzMxNDgwMzE0LnBuZw==/original/kzm%2FoQ.png
 7,,,,,no,no,FALSE,FALSE,,,,
-8,Wavebreaker,,yaroslavtsevnick,Yes,no,no,TRUE,FALSE,https://yaroslavtsevnick.itch.io/wakebreaker,,https://yaroslavtsevnick.itch.io/,https://img.itch.zone/aW1hZ2UvNDkzODk2OS8zMDEwNzc5MC5naWY=/original/KPiSpZ.gif
-9,Eve,50%,webdemon,Yes,yes,no,TRUE,TRUE,https://webdemon.itch.io/eve-learn-to-read,,https://webdemon.itch.io/eve-learn-to-read,https://img.itch.zone/aW1hZ2UvNDQ2MjU4Ni8yNjYwMjkxMC5naWY=/original/P81mQD.gif
-10,Toybox Terror,free,fifty-leven,Yes,yes,no,FALSE,FALSE,https://fifty-leven.itch.io/toybox-terror,,https://fifty-leven.itch.io/,https://img.itch.zone/aW1nLzMxMDUzMDQ0LnBuZw==/original/RbVlzA.png
-11,ORBITOM,free,Toaster Games,Yes,yes,yes,TRUE,FALSE,https://toastergames.itch.io/orbitom,,https://toastergames.itch.io/,https://img.itch.zone/aW1hZ2UvNTE4NTcwMS8zMTA2MTk2OS5wbmc=/original/SuBA6b.png
+8,Wakebreaker,50%,yaroslavtsevnick,Yes,yes,yes,TRUE,FALSE,https://yaroslavtsevnick.itch.io/wakebreaker,,https://yaroslavtsevnick.itch.io/,https://img.itch.zone/aW1hZ2UvNDkzODk2OS8zMDEwNzc5MC5naWY=/original/KPiSpZ.gif
+9,Eve,50%,webdemon,Yes,yes,yes,TRUE,TRUE,https://webdemon.itch.io/eve-learn-to-read,,https://webdemon.itch.io/eve-learn-to-read,https://img.itch.zone/aW1hZ2UvNDQ2MjU4Ni8yNjYwMjkxMC5naWY=/original/P81mQD.gif
+10,Toybox Terror,Free,fifty-leven,Yes,yes,no,TRUE,TRUE,https://fifty-leven.itch.io/toybox-terror,,https://fifty-leven.itch.io/,https://img.itch.zone/aW1nLzMxMDUzMDQ0LnBuZw==/original/RbVlzA.png
+11,ORBITOM,Free,Toaster Games,Yes,yes,yes,TRUE,TRUE,https://toastergames.itch.io/orbitom,,https://toastergames.itch.io/,https://img.itch.zone/aW1hZ2UvNTE4NTcwMS8zMTA2MTk2OS5wbmc=/original/SuBA6b.png
 12,Dead Water: Second Shift,,BitCaliber games,Yes,yes,yes,TRUE,FALSE,https://bitcalibergames.itch.io/dead-water-second-shift,,https://bitcalibergames.itch.io/,
 13,RuneLoop,50%,Team RuneLoop,No,yes,yes,TRUE,FALSE,https://xanialasagna.itch.io/runeloop-beta,,https://xanialasagna.itch.io/,https://img.itch.zone/aW1nLzIyMzMzMTE3LnBuZw==/original/DnM2xN.png
 14,Retro Derby,Free,SidFisk,No,yes,yes,TRUE,TRUE,https://sidfisk.itch.io/retro-derby,,https://sidfisk.itch.io,https://img.itch.zone/aW1nLzg5NDc4NzYucG5n/original/9H72iM.png
@@ -17,10 +17,10 @@ Day,Name,Discount,Dev,Requested artwork? Y/N,Screenshots (y/n),Icon (Y/N),Date C
 16,,,,,no,no,FALSE,FALSE,,,,
 17,Breakneck Caves,,YoukaiCountry,,yes,yes,TRUE,TRUE,https://youkaicountry.itch.io/breakneck-caverns,,https://youkaicountry.itch.io/,https://img.itch.zone/aW1nLzMxMjcxOTQ2LnBuZw==/original/b1Yiof.png
 18,,,,,no,no,FALSE,FALSE,,,,
-19,Boondoggle,50%,Xanialasagna,No,yes,yes,TRUE,TRUE,https://xanialasagna.itch.io/boondoggle-beta,,https://xanialasagna.itch.io/,https://img.itch.zone/aW1nLzIyODM1ODk4LnBuZw==/original/V01YdI.png
-20,,,,No,no,no,FALSE,FALSE,,,,
+19,Boondoggle,75%,Xanialasagna,No,yes,yes,TRUE,TRUE,https://xanialasagna.itch.io/boondoggle-beta,,https://xanialasagna.itch.io/,https://img.itch.zone/aW1nLzIyODM1ODk4LnBuZw==/original/V01YdI.png
+20,Jericho Protocol,100%,Voltive Games,Yes,yes,yes,TRUE,TRUE,https://votive-games.itch.io/jericho-protocol,,,
 21,Isolates,,Ledbetter,Yes,yes,yes,TRUE,FALSE,https://ledbetter-games.itch.io/isolates,https://play.date/games/isolates/,https://ledbetter-games.itch.io,https://img.itch.zone/aW1nLzI2Mjk5ODcwLmpwZw==/original/DEveEB.jpg
 22,Juggling Jolt & Scope,,Xesf,Yes,yes,no,TRUE,FALSE,https://play.date/games/juggling-jolt/,https://play.date/games/scope/,,https://play.date/media/games/498976/website-featured_zgTO7Yq.png
 23,OUTSIDE PARTIES,,Adams Immersive,Yes,yes,yes,TRUE,FALSE,,https://play.date/games/outside-parties/,,https://play.date/media/games/450105/Feature-Image_K2hTcxe.jpg
-24,Goblin Dungeon: Quest for the Glorb of Goblin,,Irish Jiminy,Yes,yes,yes,TRUE,FALSE,,,https://irishjiminy.itch.io/,
+24,Goblin Dungeon: Quest for the Glorb of Goblin,,Irish Jiminy,Yes,yes,yes,TRUE,FALSE,https://irishjiminy.itch.io/goblin-dungeon,,https://irishjiminy.itch.io/,
 25,Project Yellow Sitcom Lab,Free,Collab,Yes,no,yes,TRUE,TRUE,https://xanialasagna.itch.io/the-yellow-lab-sitcom-experiment,,https://xanialasagna.itch.io/,
